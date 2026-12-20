@@ -1,6 +1,15 @@
 [
   {
     "year": "2026",
+    "when": "Ending 2026 group cookout",
+    "text": "Group burger cookout and a few rounds of UNO to end 2026.<br><em>Reverse on 2026, skip the setbacks, and Draw Four for a strong 2027. UNO!</em>",
+    "photo": "images/news-cookout-2026-group.jpg",
+    "more_photos": [
+      "images/news-cookout-2026-uno.jpg"
+    ]
+  },
+  {
+    "year": "2026",
     "when": "Fall 2026",
     "text": "Welcome to Subarna Mandal (Ph.D.) and Kevin McGuinness (M.Sc.), and to Lily and Josh, who join us for their CHEM 4710 honours projects.",
     "photo": "images/group-fall-2026-parker.jpg"
